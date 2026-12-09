@@ -33,6 +33,12 @@ const projectCategories = [
         title: "Agentic AI & RAG",
         projects: [
             {
+                title: 'NyayaAI: Autonomous Judicial Intelligence & Legal Drafting',
+                description: 'AI-powered Indian criminal-law intelligence and court-drafting framework combining multimodal FIR PDF/OCR ingestion, a 4-node LangGraph StateGraph, dual-corpus Qdrant RAG (88.6% Recall@3 at 14.8 ms), Random Forest/KNN profiling, and deterministic citation-set grounding.',
+                tech: ['FastAPI', 'LangGraph', 'Qdrant', 'MongoDB', 'Scikit-learn', 'PyMuPDF'],
+                github: 'https://github.com/Omkar-Tilekar/NyayaAI'
+            },
+            {
                 title: 'Personal Knowledge Brain (RAG Assistant)',
                 description: 'User-scoped Retrieval-Augmented Generation system with persistent memory and vector database integration, enabling grounded document-based AI responses.',
                 tech: ['Python', 'ChromaDB', 'SQLite', 'LLM APIs'],
