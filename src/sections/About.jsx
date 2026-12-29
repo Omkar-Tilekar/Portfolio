@@ -18,7 +18,7 @@ export function About() {
                         </p>
 
                         <p>
-                            I am currently working as an AI Engineering Intern, building production-grade LLM applications for the healthcare domain. My work includes developing RAG pipelines, AI agent workflows, FastAPI microservices, and deploying scalable AI solutions. Alongside this, I recently completed the AWS Certified Cloud Practitioner certification and am expanding my expertise in cloud-native AI and DevOps.
+                            I am currently working as an AI Engineering Intern, building production-grade LLM applications for the healthcare domain. My work includes developing RAG pipelines, AI agent workflows, FastAPI microservices, and deploying scalable AI solutions. Alongside this, I completed AWS Cloud Practitioner coursework and am expanding my expertise in cloud-native AI and DevOps.
                         </p>
 
                         <p>

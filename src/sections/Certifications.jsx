@@ -5,9 +5,9 @@ import './Certifications.css';
 
 const certifications = [
     {
-        name: 'AWS Certified Cloud Practitioner',
-        issuer: 'Amazon Web Services',
-        status: 'Completed',
+        name: 'AWS Cloud Practitioner (Coursework)',
+        issuer: 'Amazon Web Services Training',
+        status: 'Course Completed',
         link: ''
     },
     {
